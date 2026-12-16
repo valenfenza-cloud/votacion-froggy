@@ -8,7 +8,7 @@
     '.deco:before{content:"";position:absolute;inset:-25%;background:url(' + B + 'rana.svg) 0 0/150px auto repeat;opacity:.06;transform:rotate(-9deg)}' +
     '.deco .mancha{position:absolute;border-radius:50%;filter:blur(40px)}' +
     '.deco .colinas{position:absolute;left:0;bottom:0;width:100%;height:27vh}' +
-    '.deco .hoja{position:absolute;width:3.4vmax;animation:flota 16s ease-in-out infinite}' +
+    '.deco .hojita{position:absolute;width:3.4vmax;animation:flota 16s ease-in-out infinite}' +
     '@keyframes flota{0%,100%{transform:translate(0,0) rotate(var(--r))}50%{transform:translate(1.3vmax,-1.8vmax) rotate(calc(var(--r) + 20deg))}}' +
     '.deco .brillo{position:absolute;width:.6vmax;height:.6vmax;border-radius:50%;background:#fff;box-shadow:0 0 1.2vmax #fff;animation:titila 4.5s ease-in-out infinite}' +
     '@keyframes titila{0%,100%{opacity:.15;transform:scale(.5)}50%{opacity:.95;transform:scale(1)}}' +
@@ -38,7 +38,7 @@
       '<i class="mancha" style="width:40vmax;height:40vmax;right:-12vmax;top:16vh;background:#E4F6CD;opacity:.8"></i>' +
       '<i class="mancha" style="width:30vmax;height:30vmax;left:32vw;top:26vh;background:#DAF3E5;opacity:.55"></i>';
     hojas.forEach(function (o) {
-      h += '<svg class="hoja" viewBox="0 0 40 24" style="left:' + o[0] + '%;top:' + o[1] + '%;--r:' + o[2] + 'deg;animation-delay:' + o[3] + 's">' +
+      h += '<svg class="hojita" viewBox="0 0 40 24" style="left:' + o[0] + '%;top:' + o[1] + '%;--r:' + o[2] + 'deg;animation-delay:' + o[3] + 's">' +
         '<path d="M2 12C10 0 30 0 38 12C30 24 10 24 2 12Z" fill="#BCE6AF"/><path d="M5 12H35" stroke="#A3D896" stroke-width="1.6"/></svg>';
     });
     brillos.forEach(function (o) {
